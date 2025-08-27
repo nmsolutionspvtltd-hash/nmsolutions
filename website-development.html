@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Development Service - NM Print Solution</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-gray-50 font-sans">
+    <!-- Navbar -->
+    <nav
+      class="bg-[#0B3263] shadow-gray-800 shadow-sm px-6 py-2 w-screen fixed top-0 z-50"
+    >
+      <div class="flex items-center justify-between max-w-6xl mx-auto">
+        <a href="/"
+          ><img class="w-32 h-8" src="/images/logo.png" alt="NM Solutions Logo"
+        /></a>
+
+        <!-- Mobile menu button -->
+        <button id="menuToggle" class="md:hidden text-white focus:outline-none">
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            ></path>
+          </svg>
+        </button>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex space-x-6 font-bold text-white text-lg">
+          <div class="relative group">
+            <div class="flex items-center cursor-pointer gap-2">
+              <div class="text-white hover:text-gray-200 py-2">Services</div>
+              <svg
+                class="w-5 h-5 fill-current text-white"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"
+                />
+              </svg>
+            </div>
+            <div
+              class="absolute left-0 text-lg font-normal mt-0 min-w-fit text-nowrap bg-white rounded-md shadow-lg py-1 z-10 hidden group-hover:block"
+            >
+              <a
+                href="/printer-solutions.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Printer Solutions</a
+              >
+              <a
+                href="/branding-and-design.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Branding & Design</a
+              >
+              <a
+                href="/seo.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >SEO</a
+              >
+              <a
+                href="/digital-advertising.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Digital Advertising</a
+              >
+              <a
+                href="/digital-pr.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Digital PR</a
+              >
+              <a
+                href="/social-media-optimization.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Social Media Optimization</a
+              >
+              <a
+                href="/content-marketing.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Content Marketing</a
+              >
+              <a
+                href="/online-reputation-management.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Online Reputation Management</a
+              >
+              <a
+                href="/website-development.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Website Development</a
+              >
+              <a
+                href="/mobile-app-development.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Mobile App Development</a
+              >
+              <a
+                href="/devops-and-security.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >DevOps And Security</a
+              >
+              <a
+                href="/market-research.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Market Research</a
+              >
+            </div>
+          </div>
+          <a href="/about.html" class="text-white hover:text-gray-200 py-2"
+            >About Us</a
+          >
+          <a href="/contact.html" class="text-white hover:text-gray-200 py-2"
+            >Contact</a
+          >
+        </div>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <div id="mobileMenu" class="hidden md:hidden w-full pt-4 pb-2">
+        <div class="flex flex-col space-y-2 text-white">
+          <div class="relative mobile-dropdown">
+            <button
+              class="flex items-center justify-between w-full py-2 mobile-dropdown-button"
+            >
+              <span>Services</span>
+              <svg
+                class="w-5 h-5 fill-current"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"
+                />
+              </svg>
+            </button>
+            <div
+              class="mobile-dropdown-content hidden bg-[#0a2950] pl-4 py-2 rounded mt-1"
+            >
+              <a href="/printer-solutions.html" class="block py-2"
+                >Printer Solutions</a
+              >
+              <a href="/branding-and-design.html" class="block py-2"
+                >Branding & Design</a
+              >
+              <a href="/seo.html" class="block py-2">SEO</a>
+              <a href="/digital-advertising.html" class="block py-2"
+                >Digital Advertising</a
+              >
+              <a href="/digital-pr.html" class="block py-2">Digital PR</a>
+              <a href="/social-media-optimization.html" class="block py-2"
+                >Social Media Optimization</a
+              >
+              <a href="/content-marketing.html" class="block py-2"
+                >Content Marketing</a
+              >
+              <a href="/online-reputation-management.html" class="block py-2"
+                >Online Reputation Management</a
+              >
+              <a href="/website-development.html" class="block py-2"
+                >Website Development</a
+              >
+              <a href="/mobile-app-development.html" class="block py-2"
+                >Mobile App Development</a
+              >
+              <a href="/devops-and-security.html" class="block py-2"
+                >DevOps And Security</a
+              >
+              <a href="/market-research.html" class="block py-2"
+                >Market Research</a
+              >
+            </div>
+          </div>
+          <a href="/about.html" class="block py-2">About Us</a>
+          <a href="/contact.html" class="block py-2">Contact</a>
+        </div>
+      </div>
+    </nav>
+    <!-- Responsive Navbar Functionality -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const menuToggle = document.getElementById("menuToggle");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const mobileDropdownButtons = document.querySelectorAll(
+          ".mobile-dropdown-button"
+        );
+
+        // Toggle mobile menu
+        menuToggle.addEventListener("click", function () {
+          mobileMenu.classList.toggle("hidden");
+        });
+
+        // Toggle mobile dropdowns
+        mobileDropdownButtons.forEach((button) => {
+          button.addEventListener("click", function () {
+            const dropdownContent = this.nextElementSibling;
+            dropdownContent.classList.toggle("hidden");
+          });
+        });
+      });
+    </script>
+    <!-- Services Head Section -->
+    <section class="bg-[#F3F8FF] pb-10 pt-20 px-4 md:px-6">
+      <div class="text-center max-w-6xl mx-auto mb-8 md:mb-12">
+        <h1 class="text-2xl md:text-3xl lg:text-4xl font-semibold mb-4">
+          <span class="text-[#0B5E63]"> Website Development:</span>
+          <span>Unleashing Your Online Potential </span>
+        </h1>
+        <!-- Loading Animation -->
+        <div class="w-40 mx-auto flex gap-2 overflow-hidden">
+          <div
+            class="bg-[#0B5E63] h-1 w-20 animate-loading"
+            style="animation-delay: 0s"
+          ></div>
+          <div
+            class="bg-[#0B5E63] h-1 w-4 animate-loading"
+            style="animation-delay: 0.2s"
+          ></div>
+          <div
+            class="bg-[#0B5E63] h-1 w-12 animate-loading"
+            style="animation-delay: 0.4s"
+          ></div>
+        </div>
+        <!-- Welcome paragraph -->
+        <p class="text-base md:text-lg max-w-4xl mx-auto leading-relaxed">
+          We craft tailored websites with stunning designs and seamless
+          functionality. From e-commerce platforms to corporate websites,
+          partner with us for a powerful online presence that leaves a lasting
+          impression.
+        </p>
+      </div>
+      <!-- Three columns -->
+    </section>
+    <div
+      class="grid max-w-6xl mx-auto grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 mt-8 md:mt-16 px-4 md:px-6"
+    >
+      <!--  -->
+      <div class="text-center px-4">
+        <h3 class="text-xl md:text-2xl font-bold text-blue-900 mb-3 md:mb-4">
+          Get Your Website Now
+        </h3>
+        <p class="leading-relaxed text-base">
+          Unleash your online potential with our expert website development
+          services.
+        </p>
+      </div>
+      <!-- 
+
+Create Your Online Presence
+ -->
+      <div
+        class="text-center px-4 border-t border-b sm:border-t-0 sm:border-b-0 sm:border-l sm:border-r border-gray-300 my-4 sm:my-0 py-4 sm:py-0"
+      >
+        <h3 class="text-xl md:text-2xl font-bold text-blue-900 mb-3 md:mb-4">
+          Create Your Online Presence
+        </h3>
+        <p class="leading-relaxed text-base">
+          Partner with us to craft a tailored website that leaves a lasting
+          impression on your audience.
+        </p>
+      </div>
+      <!-- 
+
+Drive Online Success
+ -->
+      <div class="text-center px-4">
+        <h3 class="text-xl md:text-2xl font-bold text-blue-900 mb-3 md:mb-4">
+          Drive Online Success
+        </h3>
+        <p class="leading-relaxed text-base">
+          From e-commerce platforms to corporate websites, we deliver
+          cutting-edge solutions for your online success.
+        </p>
+      </div>
+    </div>
+
+    <!-- Why Choose Us -->
+    <div
+      class="flex flex-col lg:flex-row max-w-6xl mx-auto min-h-0 lg:min-h-screen mt-6 md:mt-10 px-4 md:px-6"
+    >
+      <!-- Left Sidebar -->
+      <div
+        class="bg-[#0B5E63] w-full lg:w-[35%] text-white p-5 md:p-6 lg:p-10 flex flex-col"
+      >
+        <h2 class="text-xl md:text-2xl lg:text-3xl font-bold mb-4 md:mb-8">
+          Why Choose Us for Your Website Development?
+        </h2>
+
+        <div
+          class="space-y-4 md:space-y-6 text-base md:text-lg leading-relaxed"
+        >
+          <p>
+            Choose us for your website development needs and experience the
+            expertise of our skilled team. We craft tailored solutions that
+            ensure a seamless online experience for your audience, combining
+            stunning designs that captivate visitors and leave a lasting
+            impression. Our user-friendly functionality optimizes the user
+            experience, encouraging engagement and conversions.
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Content Area -->
+      <div class="bg-white w-full lg:w-[65%]">
+        <!-- Image Section -->
+        <div class="relative overflow-hidden">
+          <img
+            src="images/webdev-whychose.png"
+            alt="Modern workspace with branding design on computer screen"
+            class="w-full h-auto lg:h-84 object-cover"
+          />
+        </div>
+
+        <!-- Content Section -->
+        <div
+          class="p-5 md:p-8 lg:p-12 text-base md:text-lg flex flex-col justify-center"
+        >
+          <h3 class="text-2xl lg:text-3xl font-medium mb-6">
+            Unlock Your Brand's Potential with a Top-Tier Web Development Agency
+          </h3>
+          <p class="mb-4 leading-relaxed">
+            Elevate your brand with our top-tier web development agency. At
+            [Your Company Name], we specialize in creating tailored solutions
+            that enhance your online presence. Our expert team crafts stunning
+            websites with seamless functionality, delivering a powerful user
+            experience that leaves a lasting impression on your audience.
+            Partner with us to unlock your brand's full potential in the digital
+            realm.
+          </p>
+          <ul class="mb-4 leading-relaxed list-disc">
+            <li>
+              <strong>Expert Team:</strong> Our skilled team of website
+              developers excels in creating tailored solutions that meet your
+              specific requirements, ensuring a seamless online experience for
+              your audience.
+            </li>
+            <li>
+              <strong>Stunning Designs: </strong> We craft visually appealing
+              designs that captivate visitors and leave a lasting impression,
+              enhancing your brand's identity and credibility.
+            </li>
+            <li>
+              <strong>User-Friendly Functionality:</strong> Our websites are
+              built with intuitive navigation and user-friendly features,
+              optimizing the user experience and encouraging engagement and
+              conversions.
+            </li>
+            <li>
+              <strong>Timely Delivery:</strong> We value your time and adhere to
+              strict timelines, ensuring timely delivery of your website to
+              kickstart your online journey without delay.
+            </li>
+            <li>
+              <strong>Continuous Support:</strong> Our dedicated support team is
+              available to address any queries or concerns, providing assistance
+              even after the website's launch.
+            </li>
+            <li>
+              <strong> Affordable Solutions:</strong> We offer competitive
+              pricing without compromising on quality, making our website
+              development services accessible to businesses of all sizes.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!-- CTA Section -->
+    <section
+      class="bg-gray-800 max-w-6xl mx-auto py-12 md:py-16 px-4 my-8 md:my-16"
+    >
+      <div class="max-w-4xl mx-auto text-center">
+        <!-- Main Heading -->
+        <h2
+          class="text-white text-xl md:text-2xl lg:text-3xl font-semibold mb-3 md:mb-4"
+        >
+          Ready To Grow Your Business With NM Print Solution Lets Talk
+        </h2>
+
+        <!-- Subtitle -->
+        <p class="text-gray-300 text-base md:text-lg mb-6 md:mb-8">
+          We'll help create a package that suits your specific needs.
+        </p>
+
+        <!-- Action Buttons -->
+        <div
+          class="flex flex-col sm:flex-row items-center justify-center gap-4"
+        >
+          <!-- Phone Number Button -->
+          <a
+            href="tel:+14122507588"
+            class="text-white font-semibold border-2 border-[#0B5E63] px-6 py-3 rounded hover:border-gray-400 transition-colors duration-200 w-full sm:w-auto text-center"
+          >
+            +1 412-250-7588
+          </a>
+
+          <!-- Or Text -->
+          <span class="text-gray-300 text-lg">Or</span>
+
+          <!-- Get Proposal Button -->
+          <a
+            href="/contact.html"
+            class="bg-[#0B5E63] hover:bg-teal-700 text-white px-8 py-3 rounded font-semibold transition-colors duration-200 w-full sm:w-auto text-center"
+          >
+            GET A PROPOSAL
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- Marketing Section -->
+    <div class="max-w-6xl mx-auto pb-8 md:pb-16 px-4 md:px-6">
+      <!-- Enhanced Online Presence Section -->
+      <div
+        class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 items-center mb-12 md:mb-20"
+      >
+        <div>
+          <h2
+            class="text-2xl md:text-3xl font-bold text-gray-900 mb-3 md:mb-4 text-center lg:text-left"
+          >
+            Enhanced Online Presence
+            <div class="w-12 h-0.5 bg-teal-600 mt-2 mx-auto lg:mx-0"></div>
+          </h2>
+
+          <ul
+            class="space-y-4 list-disc md:space-y-6 text-gray-700 leading-relaxed"
+          >
+            <li>
+              Expanding Brand Visibility: Websites act as virtual storefronts,
+              reaching a global audience and increasing brand exposure.
+            </li>
+            <li>
+              24/7 Accessibility: Websites remain accessible round-the-clock,
+              facilitating continuous engagement with customers worldwide.
+            </li>
+            <li>
+              Global Market Reach: The borderless nature of the internet allows
+              businesses to penetrate international markets, expanding their
+              customer base.
+            </li>
+            <li>
+              Data-Driven Insights: Websites gather valuable user data,
+              providing insights for data-driven decision-making and strategic
+              business growth.
+            </li>
+          </ul>
+        </div>
+
+        <img
+          src="images/website-dev-online-presence.png"
+          alt="SEO Content Strategy"
+          class="w-full max-w-md mx-auto lg:max-w-none"
+        />
+      </div>
+
+      <!-- Seamless User Experience Section -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 items-center">
+        <img
+          src="images/website-dev-experience.png"
+          alt="Seamless User Experience"
+          class="w-full max-w-md mx-auto lg:max-w-none order-1 lg:order-1"
+        />
+
+        <div class="order-2 lg:order-2">
+          <h2
+            class="text-2xl md:text-3xl font-bold text-gray-900 mb-3 md:mb-4 text-center lg:text-left"
+          >
+            Seamless User Experience
+            <div class="w-12 h-0.5 bg-teal-600 mt-2 mx-auto lg:mx-0"></div>
+          </h2>
+
+          <ul
+            class="space-y-4 list-disc md:space-y-6 text-gray-700 leading-relaxed"
+          >
+            <li>
+              Positive User Engagement: Intuitive navigation and user-friendly
+              features create a satisfying experience, encouraging user
+              engagement and interactions.
+            </li>
+            <li>
+              Boosted Credibility: A well-designed website instills trust and
+              credibility among visitors, enhancing the brand's identity in the
+              digital landscape.
+            </li>
+            <li>
+              Competitive Edge: A well-optimized website sets brands apart from
+              competitors, establishing a strong online presence and attracting
+              more potential customers.
+            </li>
+            <li>
+              Facilitating Conversions: Seamless functionality and an
+              easy-to-navigate interface encourage conversions, driving business
+              growth and success.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!-- Section -->
+    <div class="bg-[#003467] text-white py-8 md:py-10 px-4 md:px-6">
+      <!-- Feature Cards Section -->
+      <div class="max-w-6xl mx-auto py-6 md:py-8 space-y-4">
+        <h1
+          class="text-lg md:text-xl lg:text-3xl text-center leading-relaxed px-2"
+        >
+          Web Development Excellence: Tailored Solutions and Stunning Designs
+          for Seamless User Experiences
+        </h1>
+        <!-- Tailored Solutions -->
+        <div
+          class="flex flex-col sm:flex-row bg-white shadow-sm overflow-hidden"
+        >
+          <div class="flex-1 p-4">
+            <h3 class="text-lg md:text-xl font-medium text-gray-800 mb-1">
+              Tailored Solutions
+            </h3>
+            <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+              Our web development services offer customized solutions that align
+              with your brand's unique needs and objectives, ensuring a website
+              that stands out from the crowd.
+            </p>
+          </div>
+          <div
+            class="w-full sm:w-32 h-24 sm:h-auto bg-[#F58733] flex items-center justify-center p-5"
+          >
+            <img
+              src="images/content-define.png"
+              class="w-16 sm:w-full object-contain sm:object-cover"
+              alt="Strategic Branding"
+            />
+          </div>
+        </div>
+
+        <!-- 
+
+Boosted Website Traffic -->
+        <div
+          class="flex flex-col sm:flex-row bg-white shadow-sm overflow-hidden"
+        >
+          <div
+            class="w-full sm:w-32 h-24 sm:h-auto bg-[#F58733] flex items-center justify-center p-5 order-1 sm:order-1"
+          >
+            <img
+              src="images/content-strategy.png"
+              class="w-16 sm:w-full object-contain sm:object-cover"
+              alt="
+
+Boosted Website Traffic"
+            />
+          </div>
+          <div class="flex-1 p-4 order-2 sm:order-2">
+            <h3 class="text-lg md:text-xl font-medium text-black mb-1">
+              Stunning Designs
+            </h3>
+            <p class="text-black leading-relaxed text-sm md:text-base">
+              We craft visually appealing and modern designs that capture
+              visitors' attention, enhancing your brand's identity and leaving a
+              lasting impression.
+            </p>
+          </div>
+        </div>
+
+        <!-- Increased Audience Engagement -->
+        <div
+          class="flex flex-col sm:flex-row bg-white shadow-sm overflow-hidden"
+        >
+          <div class="flex-1 p-4">
+            <h3 class="text-lg md:text-xl font-medium text-gray-800 mb-1">
+              Seamless Functionality
+            </h3>
+            <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+              Our expert team ensures seamless functionality, creating a
+              user-friendly experience that encourages engagement and drives
+              conversions.
+            </p>
+          </div>
+          <div
+            class="w-full sm:w-32 h-24 sm:h-auto bg-[#F58733] flex items-center justify-center p-5"
+          >
+            <img
+              src="images/content-analysis.png"
+              class="w-16 sm:w-full object-contain sm:object-cover"
+              alt="Increased Audience Engagement"
+            />
+          </div>
+        </div>
+
+        <!-- 
+Responsive and Mobile-Optimized  -->
+        <div
+          class="flex flex-col sm:flex-row bg-white shadow-sm overflow-hidden"
+        >
+          <div
+            class="w-full sm:w-32 h-24 sm:h-auto bg-[#F58733] flex items-center justify-center p-5 order-1 sm:order-1"
+          >
+            <img
+              src="images/content-production.png"
+              class="w-16 sm:w-full object-contain sm:object-cover"
+              alt="Strategic Branding"
+            />
+          </div>
+          <div class="flex-1 p-4 order-2 sm:order-2">
+            <h3 class="text-lg md:text-xl font-medium text-black mb-1">
+              Responsive and Mobile-Optimized
+            </h3>
+            <p class="text-black leading-relaxed text-sm md:text-base">
+              Websites developed by us are responsive and optimized for mobile
+              devices, guaranteeing a consistent and enjoyable experience across
+              various platforms.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Contact Section -->
+    <div class="bg-gray-100 py-12 md:py-16 px-4 md:px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+          <!-- Left Column -->
+          <div>
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-2">
+              Feel free to contact us
+            </h2>
+            <div class="w-12 h-1 bg-teal-600 mb-4 md:mb-6"></div>
+
+            <p class="text-gray-600 mb-6 md:mb-8 leading-relaxed text-base">
+              Elevate your office productivity with expert printer help.
+              Minimize frustrating downtime, engage your team with reliable
+              equipment, and unlock seamless workflow possibilities!
+            </p>
+
+            <div class="space-y-4">
+              <div class="flex items-start md:items-center space-x-3">
+                <div
+                  class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center mt-1 md:mt-0"
+                >
+                  <svg
+                    class="w-4 h-4 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-semibold text-gray-800">+1 412-250-7588</p>
+                  <p class="text-sm text-gray-600">Give us a call</p>
+                </div>
+              </div>
+
+              <div class="flex items-start md:items-center space-x-3">
+                <div
+                  class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center mt-1 md:mt-0"
+                >
+                  <svg
+                    class="w-4 h-4 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                    ></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-semibold text-gray-800 break-all">
+                    info@nmprintsolution.com
+                  </p>
+                  <p class="text-sm text-gray-600">24/7 online help</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column - Contact Form -->
+          <div>
+            <form
+              method="POST"
+              action="https://api.web3forms.com/submit"
+              class="space-y-4"
+            >
+              <input
+                type="hidden"
+                name="access_key"
+                value="7ac5acba-d160-4073-aa37-d75576710d64"
+              />
+              <div class="grid grid-cols-2 gap-4">
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="Name"
+                  class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent outline-none"
+                />
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Email"
+                  class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent outline-none"
+                />
+              </div>
+              <textarea
+                name="message"
+                placeholder="Message"
+                rows="4"
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent outline-none resize-none"
+              ></textarea>
+
+              <div class="flex justify-end">
+                <button
+                  type="submit"
+                  class="bg-teal-600 hover:bg-[#0B5E63] text-white font-semibold px-8 py-3 rounded-full transition-colors duration-200"
+                >
+                  CONTACT US
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Footer -->
+    <footer class="bg-[#0B3263] leading-relaxed text-white">
+      <!-- Main Footer Content -->
+      <div class="px-4 md:px-6 py-8 md:py-12">
+        <div class="max-w-6xl mx-auto">
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-base md:text-lg"
+          >
+            <!-- Useful Links -->
+            <div>
+              <h3 class="text-xl font-semibold mb-3">Useful Links</h3>
+              <!-- Loading Animation -->
+              <div class="w-24 flex gap-2 mb-5 overflow-hidden">
+                <div
+                  class="bg-[#0B5E63] h-1 w-12 animate-loading"
+                  style="animation-delay: 0s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-2 animate-loading"
+                  style="animation-delay: 0.2s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-8 animate-loading"
+                  style="animation-delay: 0.4s"
+                ></div>
+              </div>
+              <ul class="space-y-3">
+                <li>
+                  <a href="/about.html" class="hover:text-white transition-colors"
+                    >About us</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/contact.html"
+                    class="hover:text-white transition-colors"
+                    >Contact us</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/privacy-policy.html"
+                    class="hover:text-white transition-colors"
+                    >Privacy Policy</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/refund-policy.html"
+                    class="hover:text-white transition-colors"
+                    >Refund Policy</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/cookies-policy.html"
+                    class="hover:text-white transition-colors"
+                    >Cookies Policy</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/terms-and-conditions.html"
+                    class="hover:text-white transition-colors"
+                    >Terms & Conditions</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <!-- Our Services -->
+            <div>
+              <h3 class="text-xl font-semibold mb-3">Our Services</h3>
+              <!-- Loading Animation -->
+              <div class="w-24 flex gap-2 mb-5 overflow-hidden">
+                <div
+                  class="bg-[#0B5E63] h-1 w-12 animate-loading"
+                  style="animation-delay: 0s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-2 animate-loading"
+                  style="animation-delay: 0.2s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-8 animate-loading"
+                  style="animation-delay: 0.4s"
+                ></div>
+              </div>
+              <ul class="space-y-3">
+                <li>
+                  <a
+                    href="/printer-solutions.html"
+                    class="hover:text-white transition-colors"
+                    >Printer Solutions</a
+                  >
+                </li>
+                <li>
+                  <a href="/seo.html" class="hover:text-white transition-colors"
+                    >SEO</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/digital-pr.html"
+                    class="hover:text-white transition-colors"
+                    >Digital PR</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/content-marketing.html"
+                    class="hover:text-white transition-colors"
+                    >Content Marketing</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/online-reputation-management.html"
+                    class="hover:text-white transition-colors"
+                    >Online Reputation Management</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/devops-and-security.html"
+                    class="hover:text-white transition-colors"
+                    >DevOps And Security</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <!-- Additional Services -->
+            <div>
+              <h3 class="text-xl font-semibold mb-3 opacity-0">Services</h3>
+              <!-- Loading Animation -->
+              <div class="w-24 flex gap-2 mb-5 overflow-hidden">
+                <div
+                  class="bg-[#0B5E63] h-1 w-12 animate-loading"
+                  style="animation-delay: 0s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-2 animate-loading"
+                  style="animation-delay: 0.2s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-8 animate-loading"
+                  style="animation-delay: 0.4s"
+                ></div>
+              </div>
+              <ul class="space-y-3">
+                <li>
+                  <a
+                    href="/branding-and-design.html"
+                    class="hover:text-white transition-colors"
+                    >Branding & Design</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/digital-advertising.html"
+                    class="hover:text-white transition-colors"
+                    >Digital Advertising</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/social-media-optimization.html"
+                    class="hover:text-white transition-colors"
+                    >Social Media Optimization</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/online-reputation-management.html"
+                    class="hover:text-white transition-colors"
+                    >Online Reputation Management</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/mobile-app-development.html"
+                    class="hover:text-white transition-colors"
+                    >Mobile App Development</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/terms-and-conditions.html"
+                    class="hover:text-white transition-colors"
+                    >Market Research</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <!-- Contact Information -->
+            <div class="font-medium">
+              <h3 class="text-xl font-semibold mb-3">
+                Contact NM Print Solution
+              </h3>
+              <!-- Loading Animation -->
+              <div class="w-24 flex gap-2 mb-5 overflow-hidden">
+                <div
+                  class="bg-[#0B5E63] h-1 w-12 animate-loading"
+                  style="animation-delay: 0s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-2 animate-loading"
+                  style="animation-delay: 0.2s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-8 animate-loading"
+                  style="animation-delay: 0.4s"
+                ></div>
+              </div>
+              <div class="space-y-4">
+                <!-- Phone -->
+                <div class="flex items-start md:items-center space-x-3">
+                  <div class="w-5 h-5 flex-shrink-0 mt-1 md:mt-0">
+                    <svg
+                      class="w-5 h-5 text-[#0B5E63]"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"
+                      />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="text-white font-semibold">+1 412-250-7588</div>
+                    <div class="text-sm">Give us a call</div>
+                  </div>
+                </div>
+
+                <!-- Address -->
+                <div class="flex items-start space-x-3">
+                  <div class="w-5 h-5 flex-shrink-0 mt-1">
+                    <svg
+                      class="w-5 h-5 text-[#0B5E63]"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                  </div>
+                  <div class="text-sm md:text-base">
+                    <div>55 California St, Suite</div>
+                    <div>1200, San Francisco,</div>
+                    <div>CA, United States of</div>
+                    <div>America, USA, 94104</div>
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="flex items-start md:items-center space-x-3">
+                  <div class="w-5 h-5 flex-shrink-0 mt-1 md:mt-0">
+                    <svg
+                      class="w-5 h-5 text-[#0B5E63]"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"
+                      />
+                      <path
+                        d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"
+                      />
+                    </svg>
+                  </div>
+                  <div class="text-sm md:text-base break-all">
+                    info@nmprintsolution.com
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Section -->
+      <div class="bg-[#202020] px-4 md:px-6 py-6 md:py-8">
+        <div class="max-w-6xl mx-auto">
+          <!-- Disclaimer -->
+          <div
+            class="text-center text-sm md:text-base leading-relaxed mb-4 md:mb-6"
+          >
+            <strong>DISCLAIMER:</strong> NM Print Solution offers professional
+            services including Printer Solutions, Branding & Design, SEO
+            Services, Digital Advertising, Digital PR, Social Media
+            Optimization, Content Marketing, Online Reputation Management,
+            Website Development, Mobile App Development, DevOps & Security, and
+            Market Research. All physical products purchased through our
+            platform are supported and warranted directly by their
+            manufacturers. We may earn commissions through affiliate programs,
+            such as Amazon Associates, at no extra cost to you. Some products
+            may also be available on manufacturer websites. For any questions
+            about our services or products, please review our Refund Policy or
+            Contact Us—our  customer success team are always on, ensuring your software runs smoothly 365 days a year.
+          </div>
+
+          <!-- Copyright -->
+          <div class="text-center text-gray-400 text-xs md:text-sm">
+            Copyright © 2025, All Right Reserved NM Print Solution
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="//code.jivosite.com/widget/dWm3QWvZo1" async></script>
+  </body>
+</html>

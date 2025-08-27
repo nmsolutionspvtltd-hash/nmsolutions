@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Market Research Service - NM Print Solution</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-gray-50 font-sans">
+    <!-- Navbar -->
+    <nav
+      class="bg-[#0B3263] shadow-gray-800 shadow-sm px-6 py-2 w-screen fixed top-0 z-50"
+    >
+      <div class="flex items-center justify-between max-w-6xl mx-auto">
+        <a href="/"><img class="w-32 h-8" src="/images/logo.png" alt="NM Solutions Logo" /></a>
+
+        <!-- Mobile menu button -->
+        <button id="menuToggle" class="md:hidden text-white focus:outline-none">
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            ></path>
+          </svg>
+        </button>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex space-x-6 font-bold text-white text-lg">
+          <div class="relative group">
+            <div class="flex items-center cursor-pointer gap-2">
+              <div class="text-white hover:text-gray-200 py-2">Services</div>
+              <svg
+                class="w-5 h-5 fill-current text-white"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"
+                />
+              </svg>
+            </div>
+            <div
+              class="absolute left-0 text-lg font-normal mt-0 min-w-fit text-nowrap bg-white rounded-md shadow-lg py-1 z-10 hidden group-hover:block"
+            >
+              <a
+                href="/printer-solutions.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Printer Solutions</a
+              >
+              <a
+                href="/branding-and-design.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Branding & Design</a
+              >
+              <a
+                href="/seo.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >SEO</a
+              >
+              <a
+                href="/digital-advertising.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Digital Advertising</a
+              >
+              <a
+                href="/digital-pr.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Digital PR</a
+              >
+              <a
+                href="/social-media-optimization.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Social Media Optimization</a
+              >
+              <a
+                href="/content-marketing.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Content Marketing</a
+              >
+              <a
+                href="/online-reputation-management.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Online Reputation Management</a
+              >
+              <a
+                href="/website-development.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Website Development</a
+              >
+              <a
+                href="/mobile-app-development.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Mobile App Development</a
+              >
+              <a
+                href="/devops-and-security.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >DevOps And Security</a
+              >
+              <a
+                href="/market-research.html"
+                class="block p-3 text-sm text-gray-700 hover:bg-gray-100"
+                >Market Research</a
+              >
+            </div>
+          </div>
+          <a href="/about.html" class="text-white hover:text-gray-200 py-2"
+            >About Us</a
+          >
+          <a href="/contact.html" class="text-white hover:text-gray-200 py-2"
+            >Contact</a
+          >
+        </div>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <div id="mobileMenu" class="hidden md:hidden w-full pt-4 pb-2">
+        <div class="flex flex-col space-y-2 text-white">
+          <div class="relative mobile-dropdown">
+            <button
+              class="flex items-center justify-between w-full py-2 mobile-dropdown-button"
+            >
+              <span>Services</span>
+              <svg
+                class="w-5 h-5 fill-current"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"
+                />
+              </svg>
+            </button>
+            <div
+              class="mobile-dropdown-content hidden bg-[#0a2950] pl-4 py-2 rounded mt-1"
+            >
+              <a href="/printer-solutions.html" class="block py-2"
+                >Printer Solutions</a
+              >
+              <a href="/branding-and-design.html" class="block py-2"
+                >Branding & Design</a
+              >
+              <a href="/seo.html" class="block py-2">SEO</a>
+              <a href="/digital-advertising.html" class="block py-2">Digital Advertising</a>
+              <a href="/digital-pr.html" class="block py-2">Digital PR</a>
+              <a href="/social-media-optimization.html" class="block py-2"
+                >Social Media Optimization</a
+              >
+              <a href="/content-marketing.html" class="block py-2">Content Marketing</a>
+              <a href="/online-reputation-management.html" class="block py-2"
+                >Online Reputation Management</a
+              >
+              <a href="/website-development.html" class="block py-2">Website Development</a>
+              <a href="/mobile-app-development.html" class="block py-2"
+                >Mobile App Development</a
+              >
+              <a href="/devops-and-security.html" class="block py-2">DevOps And Security</a>
+              <a href="/market-research.html" class="block py-2">Market Research</a>
+            </div>
+          </div>
+          <a href="/about.html" class="block py-2">About Us</a>
+          <a href="/contact.html" class="block py-2">Contact</a>
+        </div>
+      </div>
+    </nav>
+    <!-- Responsive Navbar Functionality -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const menuToggle = document.getElementById("menuToggle");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const mobileDropdownButtons = document.querySelectorAll(
+          ".mobile-dropdown-button"
+        );
+
+        // Toggle mobile menu
+        menuToggle.addEventListener("click", function () {
+          mobileMenu.classList.toggle("hidden");
+        });
+
+        // Toggle mobile dropdowns
+        mobileDropdownButtons.forEach((button) => {
+          button.addEventListener("click", function () {
+            const dropdownContent = this.nextElementSibling;
+            dropdownContent.classList.toggle("hidden");
+          });
+        });
+      });
+    </script>
+    <!-- Services Head Section -->
+    <section class="bg-[#F3F8FF] pb-10 pt-20 px-4 md:px-6">
+      <div class="text-center max-w-6xl mx-auto mb-8 md:mb-12">
+        <h1 class="text-2xl md:text-3xl lg:text-4xl font-semibold mb-4">
+          <span class="text-[#0B5E63]">Market Research : </span>
+          <span>Unveiling Insights for Informed Decisions </span>
+        </h1>
+        <!-- Loading Animation -->
+        <div class="w-40 mx-auto flex gap-2 overflow-hidden">
+          <div
+            class="bg-[#0B5E63] h-1 w-20 animate-loading"
+            style="animation-delay: 0s"
+          ></div>
+          <div
+            class="bg-[#0B5E63] h-1 w-4 animate-loading"
+            style="animation-delay: 0.2s"
+          ></div>
+          <div
+            class="bg-[#0B5E63] h-1 w-12 animate-loading"
+            style="animation-delay: 0.4s"
+          ></div>
+        </div>
+        <!-- Welcome paragraph -->
+        <p class="text-base md:text-lg max-w-4xl mx-auto leading-relaxed">
+          We specialize in comprehensive market research services that empower
+          businesses to make informed and strategic decisions. Partner with us
+          to gain a competitive edge, minimize risks, and maximize opportunities
+          in today's dynamic business landscape.
+        </p>
+      </div>
+      <!-- Three columns -->
+    </section>
+    <div
+      class="grid max-w-6xl mx-auto grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 mt-8 md:mt-16 px-4 md:px-6"
+    >
+      <!--  -->
+      <div class="text-center px-4">
+        <h3 class="text-xl md:text-2xl font-bold text-blue-900 mb-3 md:mb-4">
+          Strategic Market Analysis
+        </h3>
+        <p class="leading-relaxed text-base">
+          Harness the power of data-driven insights with our market research
+          services to inform your strategic decisions and stay ahead of the
+          competition.
+        </p>
+      </div>
+      <!-- 
+
+
+Competitor Intelligence
+
+ -->
+      <div
+        class="text-center px-4 border-t border-b sm:border-t-0 sm:border-b-0 sm:border-l sm:border-r border-gray-300 my-4 sm:my-0 py-4 sm:py-0"
+      >
+        <h3 class="text-xl md:text-2xl font-bold text-blue-900 mb-3 md:mb-4">
+          Competitor Intelligence
+        </h3>
+        <p class="leading-relaxed text-base">
+          Gain a competitive edge by understanding your rivals' strategies,
+          strengths, and weaknesses, allowing you to refine your approach for
+          market dominance.
+        </p>
+      </div>
+      <!-- 
+
+
+Consumer Behavior Studies
+ -->
+      <div class="text-center px-4">
+        <h3 class="text-xl md:text-2xl font-bold text-blue-900 mb-3 md:mb-4">
+          Consumer Behavior Studies
+        </h3>
+        <p class="leading-relaxed text-base">
+          Unlock consumer preferences and behavior patterns, enabling you to
+          tailor your products and services to meet and exceed customer
+          expectations.
+        </p>
+      </div>
+    </div>
+
+    <!-- Why Choose Us -->
+    <div
+      class="flex flex-col lg:flex-row max-w-6xl mx-auto min-h-0 lg:min-h-screen mt-6 md:mt-10 px-4 md:px-6"
+    >
+      <!-- Left Sidebar -->
+      <div
+        class="bg-[#0B5E63] w-full lg:w-[35%] text-white p-5 md:p-6 lg:p-10 flex flex-col"
+      >
+        <h2 class="text-xl md:text-2xl lg:text-3xl font-bold mb-4 md:mb-8">
+          Why Choose Us for Market Research?
+        </h2>
+
+        <div
+          class="space-y-4 md:space-y-6 text-base md:text-lg leading-relaxed"
+        >
+          <p>
+            Choose us for market research and unlock the potential of your
+            business with precision. Our seasoned team employs advanced
+            methodologies to deliver precise market insights that fuel your
+            strategies. We empower your decision-making with data, ensuring
+            every move is informed and effective. Gain a competitive edge by
+            understanding market trends, consumer behavior, and your
+            competitors' strategies.
+          </p>
+          <p>
+            Our research is never one-size-fits-all; it's tailored to your
+            unique business needs, optimizing your path to success. With
+            comprehensive analysis, we provide a holistic view of your market,
+            helping you minimize risks and maximize opportunities in today's
+            dynamic business landscape.
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Content Area -->
+      <div class="bg-white w-full lg:w-[65%]">
+        <!-- Image Section -->
+        <div class="relative overflow-hidden">
+          <img
+            src="images/marketresearch-whychose.png"
+            alt="Modern workspace with branding design on computer screen"
+            class="w-full h-auto lg:h-84 object-cover"
+          />
+        </div>
+
+        <!-- Content Section -->
+        <div
+          class="p-5 md:p-8 lg:p-12 text-base md:text-lg flex flex-col justify-center"
+        >
+          <h3 class="text-2xl lg:text-3xl font-medium mb-6">
+            Unlocking the Power of Market Research: Your Guide to Informed
+            Strategies
+          </h3>
+          <p class="mb-4 leading-relaxed">
+            In the ever-evolving realm of business, market research stands as
+            the compass, guiding enterprises towards success. At NM Print
+            Solution, we offer more than a mere market research service; we
+            provide an encompassing experience that encompasses expertise,
+            data-driven precision, and strategic foresight. Here's why
+            entrusting us with your market research needs is a decision worth
+            making:
+          </p>
+          <ul class="mb-4 leading-relaxed list-disc">
+            <li>
+              <strong>Unmatched Expertise:</strong> Our seasoned team boasts
+              extensive experience and employs cutting-edge methodologies to
+              ensure the delivery of precise, actionable market insights. We
+              understand the intricacies of market dynamics and consumer
+              behavior.
+            </li>
+            <li>
+              <strong>Data-Driven Decision Power:</strong> In today's data-rich
+              landscape, making decisions based on instincts or outdated
+              information is no longer viable. We empower your strategies with
+              data, turning them into well-informed, effective decisions. By
+              analyzing market trends, consumer sentiments, and competitor
+              strategies, we provide you with a comprehensive understanding of
+              your business environment.
+            </li>
+            <li>
+              <strong>The Competitive Edge:</strong> In a fiercely competitive
+              arena, knowledge is power. Understanding market trends, consumer
+              behavior, and the strategies employed by competitors grants you a
+              significant competitive edge. Armed with this intelligence, you
+              can proactively adapt and thrive in a market that's constantly
+              evolving.
+            </li>
+            <li>
+              <strong>Customized Solutions:</strong> We acknowledge that every
+              business is unique. As such, our research is never
+              one-size-fits-all. We customize our methodologies and approaches
+              to cater to your specific business needs. This ensures that the
+              insights we provide are not only relevant but also directly
+              applicable to the challenges and goals specific to your
+              enterprise.
+            </li>
+            <li>
+              <strong>Holistic Market Perspective:</strong> In a world marked by
+              complexity and interconnectivity, understanding the bigger picture
+              is paramount. Our research offers you a comprehensive view of your
+              market, mitigating risks and unveiling opportunities that might
+              otherwise remain hidden. This vantage point is invaluable, as it
+              equips you to make decisions that are both proactive and
+              strategic.
+            </li>
+          </ul>
+          <p>
+            In today's dynamic and fiercely competitive marketplace, choosing us
+            for market research is your surest way to navigate a path to
+            informed excellence. We stand ready to be your partner on this
+            journey, helping you not only survive but thrive in the intricate
+            landscape of modern business.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- CTA Section -->
+    <section
+      class="bg-gray-800 max-w-6xl mx-auto py-12 md:py-16 px-4 my-8 md:my-16"
+    >
+      <div class="max-w-4xl mx-auto text-center">
+        <!-- Main Heading -->
+        <h2
+          class="text-white text-xl md:text-2xl lg:text-3xl font-semibold mb-3 md:mb-4"
+        >
+          Ready To Grow Your Business With NM Print Solution Lets Talk
+        </h2>
+
+        <!-- Subtitle -->
+        <p class="text-gray-300 text-base md:text-lg mb-6 md:mb-8">
+          We'll help create a package that suits your specific needs.
+        </p>
+
+        <!-- Action Buttons -->
+        <div
+          class="flex flex-col sm:flex-row items-center justify-center gap-4"
+        >
+          <!-- Phone Number Button -->
+          <a
+            href="tel:+14122507588"
+            class="text-white font-semibold border-2 border-[#0B5E63] px-6 py-3 rounded hover:border-gray-400 transition-colors duration-200 w-full sm:w-auto text-center"
+          >
+            +1 412-250-7588
+          </a>
+
+          <!-- Or Text -->
+          <span class="text-gray-300 text-lg">Or</span>
+
+          <!-- Get Proposal Button -->
+          <a
+            href="/contact.html"
+            class="bg-[#0B5E63] hover:bg-teal-700 text-white px-8 py-3 rounded font-semibold transition-colors duration-200 w-full sm:w-auto text-center"
+          >
+            GET A PROPOSAL
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- Marketing Section -->
+    <div class="max-w-6xl mx-auto pb-8 md:pb-16 px-4 md:px-6">
+      <!-- Informed Decision-Making Section -->
+      <div
+        class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 items-center mb-12 md:mb-20"
+      >
+        <div>
+          <h2
+            class="text-2xl md:text-3xl font-bold text-gray-900 mb-3 md:mb-4 text-center lg:text-left"
+          >
+            Informed Decision-Making
+            <div class="w-12 h-0.5 bg-teal-600 mt-2 mx-auto lg:mx-0"></div>
+          </h2>
+
+          <p class="text-gray-700 leading-relaxed">
+            Market research serves as the bedrock for astute decision-making. It
+            empowers businesses with data-backed insights, enabling informed and
+            effective choices. This data-driven approach ensures that strategies
+            are finely tuned, and every move is grounded in concrete
+            information. Moreover, it's a potent tool for risk mitigation. By
+            delving deep into market dynamics, consumer preferences, and
+            competitive landscapes, market research equips businesses to adapt
+            swiftly and proactively tackle potential challenges.
+          </p>
+        </div>
+
+        <img
+          src="images/market-research-decision-making.png"
+          alt="SEO Content Strategy"
+          class="w-full max-w-md mx-auto lg:max-w-none"
+        />
+      </div>
+
+      <!-- Seamless User Experience Section -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 items-center">
+        <img
+          src="images/market-research-competetive-advantage.png"
+          alt="Seamless User Experience"
+          class="w-full max-w-md mx-auto lg:max-w-none order-1 lg:order-1"
+        />
+
+        <div class="order-2 lg:order-2">
+          <h2
+            class="text-2xl md:text-3xl font-bold text-gray-900 mb-3 md:mb-4 text-center lg:text-left"
+          >
+            Competitive Advantage
+            <div class="w-12 h-0.5 bg-teal-600 mt-2 mx-auto lg:mx-0"></div>
+          </h2>
+
+          <p class="text-gray-700 leading-relaxed">
+            Market research unveils the path to a competitive edge. It uncovers
+            vital information about consumer needs and preferences, enabling
+            businesses to tailor their offerings precisely. This not only meets
+            but exceeds customer expectations. Simultaneously, understanding
+            market trends and competitor strategies allows companies to
+            strategically position themselves. This positioning not only grants
+            them a competitive edge but also augments market share and
+            profitability, ensuring sustained success in the dynamic business
+            landscape.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- Section -->
+    <div class="bg-[#003467] text-white py-8 md:py-10 px-4 md:px-6">
+      <!-- Feature Cards Section -->
+      <div class="max-w-6xl mx-auto py-6 md:py-8 space-y-4">
+        <h1
+          class="text-lg md:text-xl lg:text-3xl text-center leading-relaxed px-2"
+        >
+          Market Research Excellence: Your Path to Precision and Competitive
+          Edge
+        </h1>
+        <!-- 
+Precision and Insight
+ -->
+        <div
+          class="flex flex-col sm:flex-row bg-white shadow-sm overflow-hidden"
+        >
+          <div class="flex-1 p-4">
+            <h3 class="text-lg md:text-xl font-medium text-gray-800 mb-1">
+              Precision and Insight
+            </h3>
+            <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+              Market research offers unparalleled precision in understanding
+              target audiences, market dynamics, and trends, providing
+              businesses with invaluable insights to make informed decisions.
+            </p>
+          </div>
+          <div
+            class="w-full sm:w-32 h-24 sm:h-auto bg-[#F58733] flex items-center justify-center p-5"
+          >
+            <img
+              src="images/content-define.png"
+              class="w-16 sm:w-full object-contain sm:object-cover"
+              alt="Strategic Branding"
+            />
+          </div>
+        </div>
+
+        <!-- 
+
+Boosted Website Traffic -->
+        <div
+          class="flex flex-col sm:flex-row bg-white shadow-sm overflow-hidden"
+        >
+          <div
+            class="w-full sm:w-32 h-24 sm:h-auto bg-[#F58733] flex items-center justify-center p-5 order-1 sm:order-1"
+          >
+            <img
+              src="images/content-strategy.png"
+              class="w-16 sm:w-full object-contain sm:object-cover"
+              alt="
+
+Boosted Website Traffic"
+            />
+          </div>
+          <div class="flex-1 p-4 order-2 sm:order-2">
+            <h3 class="text-lg md:text-xl font-medium text-black mb-1">
+              
+Risk Mitigation
+            </h3>
+            <p class="text-black leading-relaxed text-sm md:text-base">
+              It serves as a robust risk mitigation tool by uncovering potential challenges and threats in advance, enabling proactive strategies to navigate the business landscape.
+
+            </p>
+          </div>
+        </div>
+
+        <!-- Increased Audience Engagement -->
+        <div
+          class="flex flex-col sm:flex-row bg-white shadow-sm overflow-hidden"
+        >
+          <div class="flex-1 p-4">
+            <h3 class="text-lg md:text-xl font-medium text-gray-800 mb-1">
+Competitive Edge
+
+
+            </h3>
+            <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+
+Market research bestows a competitive advantage by uncovering consumer preferences and competitor strategies, allowing businesses to tailor offerings and position themselves strategically.
+
+            </p>
+          </div>
+          <div
+            class="w-full sm:w-32 h-24 sm:h-auto bg-[#F58733] flex items-center justify-center p-5"
+          >
+            <img
+              src="images/content-analysis.png"
+              class="w-16 sm:w-full object-contain sm:object-cover"
+              alt="Increased Audience Engagement"
+            />
+          </div>
+        </div>
+
+        <!-- 
+Responsive and Mobile-Optimized  -->
+        <div
+          class="flex flex-col sm:flex-row bg-white shadow-sm overflow-hidden"
+        >
+          <div
+            class="w-full sm:w-32 h-24 sm:h-auto bg-[#F58733] flex items-center justify-center p-5 order-1 sm:order-1"
+          >
+            <img
+              src="images/content-production.png"
+              class="w-16 sm:w-full object-contain sm:object-cover"
+              alt="Strategic Branding"
+            />
+          </div>
+          <div class="flex-1 p-4 order-2 sm:order-2">
+            <h3 class="text-lg md:text-xl font-medium text-black mb-1">
+              Customized Solutions
+
+
+            </h3>
+            <p class="text-black leading-relaxed text-sm md:text-base">
+              Market research is never one-size-fits-all. It's adaptable and tailored to the specific needs and goals of each business, ensuring that the insights provided are directly applicable and actionable.
+
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Contact Section -->
+    <div class="bg-gray-100 py-12 md:py-16 px-4 md:px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+          <!-- Left Column -->
+          <div>
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-2">
+              Feel free to contact us
+            </h2>
+            <div class="w-12 h-1 bg-teal-600 mb-4 md:mb-6"></div>
+
+            <p class="text-gray-600 mb-6 md:mb-8 leading-relaxed text-base">
+              Elevate your office productivity with expert printer help.
+              Minimize frustrating downtime, engage your team with reliable
+              equipment, and unlock seamless workflow possibilities!
+            </p>
+
+            <div class="space-y-4">
+              <div class="flex items-start md:items-center space-x-3">
+                <div
+                  class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center mt-1 md:mt-0"
+                >
+                  <svg
+                    class="w-4 h-4 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-semibold text-gray-800">+1 412-250-7588</p>
+                  <p class="text-sm text-gray-600">Give us a call</p>
+                </div>
+              </div>
+
+              <div class="flex items-start md:items-center space-x-3">
+                <div
+                  class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center mt-1 md:mt-0"
+                >
+                  <svg
+                    class="w-4 h-4 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                    ></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-semibold text-gray-800 break-all">
+                    info@nmprintsolution.com
+                  </p>
+                  <p class="text-sm text-gray-600">24/7 online help</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column - Contact Form -->
+          <div>
+            <form method="POST" action="https://api.web3forms.com/submit"   class="space-y-4">
+              <input type="hidden" name="access_key" value="7ac5acba-d160-4073-aa37-d75576710d64">
+              <div class="grid grid-cols-2 gap-4">
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="Name"
+                  class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent outline-none"
+                />
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Email"
+                  class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent outline-none"
+                />
+              </div>
+              <textarea
+                name="message"
+                placeholder="Message"
+                rows="4"
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent outline-none resize-none"
+              ></textarea>
+
+              <div class="flex justify-end">
+                <button
+                  type="submit"
+                  class="bg-teal-600 hover:bg-[#0B5E63] text-white font-semibold px-8 py-3 rounded-full transition-colors duration-200"
+                >
+                  CONTACT US
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Footer -->
+    <footer class="bg-[#0B3263] leading-relaxed text-white">
+      <!-- Main Footer Content -->
+      <div class="px-4 md:px-6 py-8 md:py-12">
+        <div class="max-w-6xl mx-auto">
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-base md:text-lg"
+          >
+            <!-- Useful Links -->
+            <div>
+              <h3 class="text-xl font-semibold mb-3">Useful Links</h3>
+              <!-- Loading Animation -->
+              <div class="w-24 flex gap-2 mb-5 overflow-hidden">
+                <div
+                  class="bg-[#0B5E63] h-1 w-12 animate-loading"
+                  style="animation-delay: 0s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-2 animate-loading"
+                  style="animation-delay: 0.2s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-8 animate-loading"
+                  style="animation-delay: 0.4s"
+                ></div>
+              </div>
+              <ul class="space-y-3">
+                <li>
+                  <a href="/about.html" class="hover:text-white transition-colors"
+                    >About us</a
+                  >
+                </li>
+                <li>
+                  <a href="/contact.html" class="hover:text-white transition-colors"
+                    >Contact us</a
+                  >
+                </li>
+                <li>
+                  <a href="/privacy-policy.html" class="hover:text-white transition-colors"
+                    >Privacy Policy</a
+                  >
+                </li>
+                <li>
+                  <a href="/refund-policy.html" class="hover:text-white transition-colors"
+                    >Refund Policy</a
+                  >
+                </li>
+                <li>
+                  <a href="/cookies-policy.html" class="hover:text-white transition-colors"
+                    >Cookies Policy</a
+                  >
+                </li>
+                <li>
+                  <a href="/terms-and-conditions.html" class="hover:text-white transition-colors"
+                    >Terms & Conditions</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <!-- Our Services -->
+            <div>
+              <h3 class="text-xl font-semibold mb-3">Our Services</h3>
+              <!-- Loading Animation -->
+              <div class="w-24 flex gap-2 mb-5 overflow-hidden">
+                <div
+                  class="bg-[#0B5E63] h-1 w-12 animate-loading"
+                  style="animation-delay: 0s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-2 animate-loading"
+                  style="animation-delay: 0.2s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-8 animate-loading"
+                  style="animation-delay: 0.4s"
+                ></div>
+              </div>
+              <ul class="space-y-3">
+                <li>
+                  <a href="/printer-solutions.html" class="hover:text-white transition-colors"
+                    >Printer Solutions</a
+                  >
+                </li>
+                <li>
+                  <a href="/seo.html" class="hover:text-white transition-colors">SEO</a>
+                </li>
+                <li>
+                  <a href="/digital-pr.html" class="hover:text-white transition-colors"
+                    >Digital PR</a
+                  >
+                </li>
+                <li>
+                  <a href="/content-marketing.html" class="hover:text-white transition-colors"
+                    >Content Marketing</a
+                  >
+                </li>
+                <li>
+                  <a href="/online-reputation-management.html" class="hover:text-white transition-colors"
+                  
+                  >
+                </li>
+                <li>
+                  <a href="/devops-and-security.html" class="hover:text-white transition-colors"
+                    >DevOps And Security</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <!-- Additional Services -->
+            <div>
+              <h3 class="text-xl font-semibold mb-3 opacity-0">Services</h3>
+              <!-- Loading Animation -->
+              <div class="w-24 flex gap-2 mb-5 overflow-hidden">
+                <div
+                  class="bg-[#0B5E63] h-1 w-12 animate-loading"
+                  style="animation-delay: 0s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-2 animate-loading"
+                  style="animation-delay: 0.2s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-8 animate-loading"
+                  style="animation-delay: 0.4s"
+                ></div>
+              </div>
+              <ul class="space-y-3">
+                <li>
+                  <a href="/branding-and-design.html" class="hover:text-white transition-colors"
+                    >Branding & Design</a
+                  >
+                </li>
+                <li>
+                  <a href="/digital-advertising.html" class="hover:text-white transition-colors"
+                    >Digital Advertising</a
+                  >
+                </li>
+                <li>
+                  <a href="/social-media-optimization.html" class="hover:text-white transition-colors"
+                    >Social Media Optimization</a
+                  >
+                </li>
+                <li>
+                  <a href="/online-reputation-management.html" class="hover:text-white transition-colors"
+                    >Online Reputation Management</a
+                  >
+                </li>
+                <li>
+                  <a href="/mobile-app-development.html" class="hover:text-white transition-colors"
+                    >Mobile App Development</a
+                  >
+                </li>
+                <li>
+                  <a href="/terms-and-conditions.html" class="hover:text-white transition-colors"
+                    >Market Research</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <!-- Contact Information -->
+            <div class="font-medium">
+              <h3 class="text-xl font-semibold mb-3">
+                Contact NM Print Solution
+              </h3>
+              <!-- Loading Animation -->
+              <div class="w-24 flex gap-2 mb-5 overflow-hidden">
+                <div
+                  class="bg-[#0B5E63] h-1 w-12 animate-loading"
+                  style="animation-delay: 0s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-2 animate-loading"
+                  style="animation-delay: 0.2s"
+                ></div>
+                <div
+                  class="bg-[#0B5E63] h-1 w-8 animate-loading"
+                  style="animation-delay: 0.4s"
+                ></div>
+              </div>
+              <div class="space-y-4">
+                <!-- Phone -->
+                <div class="flex items-start md:items-center space-x-3">
+                  <div class="w-5 h-5 flex-shrink-0 mt-1 md:mt-0">
+                    <svg
+                      class="w-5 h-5 text-[#0B5E63]"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"
+                      />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="text-white font-semibold">+1 412-250-7588</div>
+                    <div class="text-sm">Give us a call</div>
+                  </div>
+                </div>
+
+                <!-- Address -->
+                <div class="flex items-start space-x-3">
+                  <div class="w-5 h-5 flex-shrink-0 mt-1">
+                    <svg
+                      class="w-5 h-5 text-[#0B5E63]"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                  </div>
+                  <div class="text-sm md:text-base">
+                    <div>55 California St, Suite</div>
+                    <div>1200, San Francisco,</div>
+                    <div>CA, United States of</div>
+                    <div>America, USA, 94104</div>
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="flex items-start md:items-center space-x-3">
+                  <div class="w-5 h-5 flex-shrink-0 mt-1 md:mt-0">
+                    <svg
+                      class="w-5 h-5 text-[#0B5E63]"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"
+                      />
+                      <path
+                        d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"
+                      />
+                    </svg>
+                  </div>
+                  <div class="text-sm md:text-base break-all">
+                    info@nmprintsolution.com
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Section -->
+      <div class="bg-[#202020] px-4 md:px-6 py-6 md:py-8">
+        <div class="max-w-6xl mx-auto">
+          <!-- Disclaimer -->
+          <div
+            class="text-center text-sm md:text-base leading-relaxed mb-4 md:mb-6"
+          >
+            <strong>DISCLAIMER:</strong> NM Print Solution offers professional
+            services including Printer Solutions, Branding & Design, SEO
+            Services, Digital Advertising, Digital PR, Social Media
+            Optimization, Content Marketing, Online Reputation Management,
+            Website Development, Mobile App Development, DevOps & Security, and
+            Market Research. All physical products purchased through our
+            platform are supported and warranted directly by their
+            manufacturers. We may earn commissions through affiliate programs,
+            such as Amazon Associates, at no extra cost to you. Some products
+            may also be available on manufacturer websites. For any questions
+            about our services or products, please review our Refund Policy or
+            Contact Us—our  customer success team are always on, ensuring your software runs smoothly 365 days a year.
+          </div>
+
+          <!-- Copyright -->
+          <div class="text-center text-gray-400 text-xs md:text-sm">
+            Copyright © 2025, All Right Reserved NM Print Solution
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="//code.jivosite.com/widget/dWm3QWvZo1" async></script>
+  </body>
+</html>
